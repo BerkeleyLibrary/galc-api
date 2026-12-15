@@ -88,7 +88,7 @@ RUN apt-get update -qq && apt-get install -y --no-install-recommends \
 USER $APP_USER
 
 # Base image ships with an older version of bundler
-RUN gem install bundler --version 4.0.8
+RUN gem install bundler --version 4.1.2
 
 # Install gems. We don't enforce the validity of the Gemfile.lock until the
 # final (production) stage.
